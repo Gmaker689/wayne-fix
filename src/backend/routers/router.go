@@ -51,6 +51,7 @@ import (
 	"github.com/Qihoo360/wayne/src/backend/controllers/publishstatus"
 	"github.com/Qihoo360/wayne/src/backend/controllers/pvc"
 	"github.com/Qihoo360/wayne/src/backend/controllers/secret"
+	"github.com/Qihoo360/wayne/src/backend/controllers/service"
 	"github.com/Qihoo360/wayne/src/backend/controllers/statefulset"
 	"github.com/Qihoo360/wayne/src/backend/controllers/webhook"
 	"github.com/Qihoo360/wayne/src/backend/health"
@@ -171,6 +172,16 @@ func init() {
 		beego.NSNamespace("/apps/:appid([0-9]+)/secrets/tpls",
 			beego.NSInclude(
 				&secret.SecretTplController{},
+			),
+		),
+		beego.NSNamespace("/apps/:appid([0-9]+)/services",
+			beego.NSInclude(
+				&service.ServiceController{},
+			),
+		),
+		beego.NSNamespace("/apps/:appid([0-9]+)/services/tpls",
+			beego.NSInclude(
+				&service.ServiceTplController{},
 			),
 		),
 		beego.NSNamespace("/apps/:appid([0-9]+)/webhooks",
