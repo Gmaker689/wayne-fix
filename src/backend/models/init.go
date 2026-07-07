@@ -43,6 +43,8 @@ var (
 	InvoiceModel                  *invoiceModel
 	NotificationModel             *notificationModel
 	NotificationLogModel          *notificationLogModel
+	ServiceModel                  *serviceModel
+	ServiceTplModel               *serviceTplModel
 	IngressModel                  *ingressModel
 	IngressTemplateModel          *ingressTemplateModel
 	HPAModel                      *hpaModel
@@ -129,6 +131,8 @@ func init() {
 	InvoiceModel = &invoiceModel{}
 	NotificationModel = &notificationModel{}
 	NotificationLogModel = &notificationLogModel{}
+	ServiceModel = &serviceModel{}
+	ServiceTplModel = &serviceTplModel{}
 	IngressModel = &ingressModel{}
 	IngressTemplateModel = &ingressTemplateModel{}
 	HPAModel = &hpaModel{}
